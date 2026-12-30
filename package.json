@@ -1,0 +1,21 @@
+{
+  "name": "cart-app",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "format:check": "prettier --check .",
+    "build": "node scripts/build.js"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.1"
+  },
+  "description": "this is hello.yml implementation. I am making changes to md file",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
