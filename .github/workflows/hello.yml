@@ -25,7 +25,8 @@ jobs:
       - name: say hello
         run: echo "Hello, world! This pipeline is triggered by ${{github.actor}}. Hello, ${{vars.Greeting}}!"
 
-create-file:
+create-file: #second job
+  needs: say-hello
   runs-on: ubuntu-latest
   steps:
     - name: Create a file
