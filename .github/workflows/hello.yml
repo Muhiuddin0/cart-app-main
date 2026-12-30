@@ -24,3 +24,9 @@ jobs:
 
       - name: say hello
         run: echo "Hello, world! This pipeline is triggered by ${{github.actor}}. Hello, ${{vars.Greeting}}!"
+
+create-file:
+  runs-on: ubuntu-latest
+  steps:
+    - name: Create a file
+      run: echo "This is a new file created by the workflow." > newfile.txt 
